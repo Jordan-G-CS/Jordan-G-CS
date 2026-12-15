@@ -53,6 +53,7 @@ I'm a Computer Science student at Tufts University pursuing opportunities in sof
 | Project | Description | Tech |
 |--------|-------------|------|
 | [**Project 1**](https://github.com/Jordan-G-CS/Income_Predictor) | Built an Income Predictor to predict if a person make more or less than 50k a year using census data.| Python, scikit-learn, pandas |
+| [**Project 2**](https://github.com/Jordan-G-CS/Diabetes_Predictor) | Built a Probabilistic Machine Learning model to predict  whether or not someone has diabetes using data from the UCI ML Repository. This model matched the industry standard scikit-learn's logistic regression| Python, Pytorch, scikit-learn, pandas, numpy |
 
 ---
 
